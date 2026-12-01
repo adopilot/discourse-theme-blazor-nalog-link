@@ -1,0 +1,6 @@
+.blazor-link-toast {
+  position: fixed; bottom: 1.5em; left: 50%; transform: translateX(-50%);
+  background: var(--tertiary); color: #fff; padding: .7em 1.2em;
+  border-radius: 6px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.3);
+  a { color: #fff; text-decoration: underline; font-weight: bold; }
+}
